@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- App Logo -->
-<img src="https://raw.githubusercontent.com/Undoing-Turtle/Mirai-Anime/refs/heads/main/Mirai-logo.png" />
+<img src="https://raw.githubusercontent.com/Undoing-Turtle/Mirai-Anime/refs/heads/main/Mirai-logo.png" width="160" />
 
 # Mirai
 
